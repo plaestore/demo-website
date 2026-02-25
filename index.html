@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plae's Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp" crossorigin="anonymous">
+
+  <style>
+    .feature-icon {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 0.75rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="./box-seam.svg " alt="brand svg" height="30px">Move It
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#" data-scroll="home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-scroll="about">About</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#" data-scroll="services">Moving Services</a></li>
+              <li><a class="dropdown-item" href="#" data-scroll="quote">Get a Quote</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#" data-scroll="contact">Contact</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Postcode" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Check</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="px-4 pt-5 my-5 text-center border-bottom">
+    <h1 class="display-4 fw-bold text-body-emphasis">Move With Joy</h1>
+    <div class="col-lg-6 mx-auto">
+      <p class="lead mb-4">
+        Reliable, on-time moving services built around care and simplicity. Whether it’s a home, office, or a single item,
+        we handle your move with professionalism—from pickup to safe delivery—so you can focus on settling in.
+      </p>
+      <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mb-5">
+        <button type="button" class="btn btn-primary btn-lg px-4 me-sm-3" data-scroll="quote">Get a Quote</button>
+        <button type="button" class="btn btn-outline-secondary btn-lg px-4" data-scroll="contact">Contact Us</button>
+      </div>
+    </div>
+
+    <div class="overflow-hidden" style="max-height: 50vh;">
+      <div class="container px-5">
+        <img src="./moving-van.jpg" class="img-fluid border rounded-3 shadow-lg mb-4" alt="Moving van" width="700"
+          height="500" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / FEATURES -->
+  <section class="container px-4 py-5" id="about">
+    <h2 class="pb-2 border-bottom">Why Move With Us?</h2>
+<br>
+    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+      <div class="feature col">
+        <div
+          class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+          <img src="./briefcase.svg" height="30" alt="Professional">
+        </div>
+        <h3 class="fs-2 text-body-emphasis">Professional</h3>
+        <p>
+          Trained movers, careful handling, and clear communication. We protect fragile items, load efficiently,
+          and deliver with attention to detail—every time.
+        </p>
+        <a href="#" class="icon-link" data-scroll="quote">
+          Get a quote
+          <img src="./chevron-right.svg" alt="">
+        </a>
+      </div>
+      
+
+      <div class="feature col">
+        <div
+          class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+          <img src="./bus-front.svg" height="30" alt="Countrywide">
+        </div>
+        <h3 class="fs-2 text-body-emphasis">Countrywide</h3>
+        <p>
+          Moving across town or across regions? We plan routes, confirm timing, and keep you updated so your move stays
+          smooth from start to finish.
+        </p>
+        <a href="#" class="icon-link" data-scroll="services">
+          View services
+          <img src="./chevron-right.svg" alt="">
+        </a>
+      </div>
+
+      <div class="feature col">
+        <div
+          class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+          <img src="./chat-square-heart.svg" height="30" alt="Personal Touch">
+        </div>
+        <h3 class="fs-2 text-body-emphasis">Personal Touch</h3>
+        <p>
+          We treat your belongings like they’re ours. Expect respectful service, flexible scheduling, and support when
+          plans change.
+        </p>
+        <a href="#" class="icon-link" data-scroll="contact">
+          Talk to us
+          <img src="./chevron-right.svg" alt="">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (Carousel section kept, but now has an id to link to) -->
+  <section class="container" id="services">
+    <h2 class="pb-2 border-bottom">Our Services</h2>
+
+    <div id="carouselExampleIndicators" class="carousel slide mt-4">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./couple.jpg" class="d-block w-100" alt="Home moving service">
+        </div>
+        <div class="carousel-item">
+          <img src="./family.jpg" class="d-block w-100" alt="Family relocation service">
+        </div>
+        <div class="carousel-item">
+          <img src="./family.jpg" class="d-block w-100" alt="Packing and delivery service">
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+ <br><br>
+ <section class="container pb-5" id="contact">
+  <h2 class="pb-2 border-bottom">Contact</h2>
+
+  <div class="row g-4 mt-2">
+    <!-- Contact Info -->
+    <div class="col-12 col-lg-5">
+      <div class="p-4 border rounded-3 bg-body-tertiary">
+        <h5 class="mb-2">Let’s talk</h5>
+        <p class="text-body-secondary mb-4">
+          Send us a message and we’ll get back to you as soon as possible.
+        </p>
+
+        <ul class="list-unstyled mb-0">
+          <li class="mb-2"><span class="fw-semibold">Email:</span> drheigns@gmail.com</li>
+          <li class="mb-2"><span class="fw-semibold">Phone:</span> +233 50 104 2014</li>
+          <li><span class="fw-semibold">Location:</span> Accra, Ghana</li>
+        </ul>
+      </div>
+    </div>
+
+   
+
+    <!-- Contact Form -->
+    <div class="col-12 col-lg-7">
+      <form class="p-4 border rounded-3" id="contactForm" autocomplete="on">
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <label for="fullName" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="fullName" name="fullName" placeholder="John Doe" required>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="col-12">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" class="form-control" id="subject" name="subject" placeholder="Moving request / Question" required>
+          </div>
+
+          <div class="col-12">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" name="message" rows="5"
+              placeholder="Tell us what you're moving, pickup & drop-off locations, and your preferred date." required></textarea>
+          </div>
+
+          <div class="col-12 d-grid d-sm-flex gap-2">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <button class="btn btn-outline-secondary" type="reset">Clear</button>
+          </div>
+
+          <div class="col-12">
+            <small class="text-body-secondary" id="formStatus"></small>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top">
+      <div class="col mb-3">
+        <a href="#" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none" data-scroll="home">
+          <img src="./box-seam.svg" alt="Move It" height="28">
+          <span class="ms-2 fw-semibold">Move It</span>
+        </a>
+        <p class="text-body-secondary">David Anane © 2024</p>
+      </div>
+
+      <div class="col mb-3"></div>
+
+      <div class="col mb-3">
+        <h5>Company</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="home">Home</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="about">About</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="services">Services</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="quote">Get a Quote</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col mb-3">
+        <h5>Services</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="services">Home Moving</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="services">Office Relocation</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="services">Packing Support</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="services">Dispatch & Delivery</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="contact">Custom Requests</a></li>
+        </ul>
+      </div>
+
+      <div class="col mb-3">
+        <h5>Support</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="contact">Help & Contact</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="quote">Pricing</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="services">Service Areas</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="about">FAQs</a></li>
+          <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary" data-scroll="home">Back to top</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Your script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
